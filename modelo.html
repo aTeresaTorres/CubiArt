@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo · CUBI ART</title>
+<meta name="description" content="Figura de cubos de papel hecha a mano por CUBI ART.">
+<meta name="theme-color" content="#e8506a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 3 6.5v11L12 22l9-4.5v-11z' fill='%23e8506a'/%3E%3Cpath d='M12 2 3 6.5 12 11l9-4.5z' fill='%23f58a9c'/%3E%3Cpath d='M12 11v11l9-4.5v-11z' fill='%23c93752'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="./" aria-label="CUBI ART, inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6.5v11L12 22l9-4.5v-11z" fill="#e8506a"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#f58a9c"/><path d="M12 11v11l9-4.5v-11z" fill="#c93752"/></svg>CUBI ART</a>
+  <button class="menu-btn" id="abrirMenu" aria-expanded="false" aria-controls="nav" aria-label="Menú"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Principal">
+    <a href="./#catalogo">Catálogo</a><a href="./#como-pedir">Cómo pedir</a><a href="./#entregas">Entregas</a><a href="./#disena">Diseña el tuyo</a><a href="./#preguntas">Preguntas</a><a href="./#contacto" class="btn pri chico">Contacto</a>
+  </nav>
+</header>
+
+<main id="ficha" class="ficha" aria-live="polite"><div class="carga" role="status">Cargando modelo…</div></main>
+
+<footer class="pie">
+  <div class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6.5v11L12 22l9-4.5v-11z" fill="#e8506a"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#f58a9c"/><path d="M12 11v11l9-4.5v-11z" fill="#c93752"/></svg>CUBI ART</div>
+  <nav aria-label="Pie de página"><a href="./#catalogo">Catálogo</a><a href="./#como-pedir">Cómo pedir</a><a data-studio>CUBI ART Studio</a><a data-ig>Instagram</a><a data-correo>Correo</a></nav>
+  <p>© <span id="anio"></span> CUBI ART · Figuras de cubos de papel hechas a mano.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/modelo.js"></script>
+</body>
+</html>

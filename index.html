@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CUBI ART · Figuras de cubos de papel hechas a mano</title>
+<meta name="description" content="Figuras de cubitos de papel hechas a mano, en cubos de 2x2 y 3x3 cm. Elige un modelo del catálogo o diseña el tuyo en CUBI ART Studio.">
+<meta property="og:title" content="CUBI ART">
+<meta property="og:description" content="Figuras de cubitos de papel hechas a mano. Elige un modelo o diseña el tuyo.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e8506a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 3 6.5v11L12 22l9-4.5v-11z' fill='%23e8506a'/%3E%3Cpath d='M12 2 3 6.5 12 11l9-4.5z' fill='%23f58a9c'/%3E%3Cpath d='M12 11v11l9-4.5v-11z' fill='%23c93752'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#catalogo">Saltar al catálogo</a>
+<header class="barra">
+  <a class="marca" href="./" aria-label="CUBI ART, inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6.5v11L12 22l9-4.5v-11z" fill="#e8506a"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#f58a9c"/><path d="M12 11v11l9-4.5v-11z" fill="#c93752"/></svg>CUBI ART</a>
+  <button class="menu-btn" id="abrirMenu" aria-expanded="false" aria-controls="nav" aria-label="Menú"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Principal">
+    <a href="#catalogo">Catálogo</a><a href="#como-pedir">Cómo pedir</a><a href="#entregas">Entregas</a><a href="#disena">Diseña el tuyo</a><a href="#preguntas">Preguntas</a><a href="#contacto" class="btn pri chico">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-txt">
+      <p class="etiqueta">Hecho a mano, cubo por cubo</p>
+      <h1>Figuras de cubitos de papel <em>a tu medida</em></h1>
+      <p class="lead">Elige un modelo del catálogo y pídelo en cubos de 2x2 o 3x3 cm. ¿Tienes otra idea? Diséñala tú en CUBI ART Studio y nos la mandas.</p>
+      <div class="acciones"><a class="btn pri" href="#catalogo">Ver catálogo</a><a class="btn" data-studio>Diseñar el mío ↗</a></div>
+    </div>
+    <div class="hero-3d"><canvas id="heroCubo" role="img" aria-label="Corazón de cubos de papel girando"></canvas><span class="pista">Arrastra para girar</span></div>
+  </section>
+
+  <section id="catalogo" class="seccion">
+    <div class="cabeza">
+      <div><h2>Catálogo</h2><p class="sub">Toca un modelo para verlo en 3D, revisar medidas y pedirlo.</p></div>
+      <div class="filtros">
+        <label class="buscar"><span class="vh">Buscar modelo</span><input id="buscar" type="search" placeholder="Buscar modelo…" autocomplete="off"></label>
+        <label><span class="vh">Ordenar</span><select id="orden"><option value="nuevos">Más nuevos</option><option value="barato">Menor precio</option><option value="caro">Mayor precio</option><option value="nombre">Nombre (A-Z)</option></select></label>
+      </div>
+    </div>
+    <div id="grid" class="grid" aria-live="polite"><div class="carga" role="status">Cargando modelos…</div></div>
+  </section>
+
+  <section id="como-pedir" class="seccion clara">
+    <h2>Cómo pedir</h2>
+    <p class="sub">Sin pagos en línea: todo lo acordamos contigo por mensaje.</p>
+    <ol class="pasos">
+      <li><b>1</b><h3>Elige tu modelo</h3><p>Escoge uno del catálogo o manda tu propio diseño.</p></li>
+      <li><b>2</b><h3>Mándanos tu pedido</h3><p>Llena el formulario con tu nombre y cómo contactarte: Instagram, WhatsApp o correo.</p></li>
+      <li><b>3</b><h3>Te escribimos</h3><p>Confirmamos contigo tamaño, colores, precio y entrega.</p></li>
+      <li><b>4</b><h3>Lo armamos a mano</h3><p>Cada figura se arma cubo por cubo con hojas de papel de color.</p></li>
+    </ol>
+  </section>
+
+  <section id="tamanos" class="seccion">
+    <h2>Dos tamaños de cubo</h2>
+    <p class="sub">El mismo modelo se puede hacer en cualquiera de los dos. El de 3x3 queda 1.5 veces más grande.</p>
+    <div class="tam">
+      <div class="tam-card"><div class="cubo c2" aria-hidden="true"></div><h3>2x2 cm</h3><p>Cada cubo mide 2 cm por lado. Más chico y económico: ideal para el escritorio o para regalar.</p></div>
+      <div class="tam-card"><div class="cubo c3" aria-hidden="true"></div><h3>3x3 cm</h3><p>Cada cubo mide 3 cm por lado. Más vistoso: ideal para decorar o como pieza principal.</p></div>
+    </div>
+    <p class="nota centro">En la ficha de cada modelo ves sus medidas en los dos tamaños. La figura terminada suele quedar 1 o 2 cm más grande por los dobleces del papel.</p>
+  </section>
+
+  <section id="entregas" class="seccion clara">
+    <h2>Entregas</h2>
+    <p class="sub">Entregamos <b>solo en Colima y Villa de Álvarez</b>; no hacemos envíos a otros municipios.</p>
+    <div class="entregas">
+      <div>
+        <div class="entrega-op"><h3>A domicilio</h3><p>Dentro de Colima o Villa de Álvarez. El envío se cobra aparte: te decimos cuánto al confirmar tu pedido.</p></div>
+        <div class="entrega-op"><h3>En un punto de entrega</h3><p>Nos vemos en uno de estos lugares. Acordamos contigo el día y la hora.</p>
+          <ul class="puntos" id="puntos"></ul></div>
+      </div>
+      <div class="mapa"><iframe id="mapa" title="Mapa del punto de entrega" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div>
+  </section>
+
+  <section id="disena" class="seccion studio">
+    <div class="studio-txt">
+      <p class="etiqueta clara">CUBI ART Studio</p>
+      <h2>¿No encuentras lo que buscas? Diséñalo tú</h2>
+      <p>CUBI ART Studio es nuestro editor gratuito para dibujar figuras de cubos, capa por capa, y verlas en 3D. Ahí ves cuánto mide tu figura y cuánto costaría.</p>
+      <ol class="mini-pasos">
+        <li>Abre Studio y dibuja tu figura.</li>
+        <li>Exporta tu diseño como imagen (.png) o archivo (.cub).</li>
+        <li>Mándanoslo por Instagram o cuéntanos en el formulario de contacto.</li>
+        <li>Lo revisamos y te decimos si podemos hacerlo.</li>
+      </ol>
+      <div class="acciones"><a class="btn pri claro" data-studio>Abrir CUBI ART Studio</a><a class="btn borde-claro" href="#contacto">Enviar mi diseño</a></div>
+      <p class="nota clara">Revisamos cada diseño: algunos no se pueden armar por su forma o tamaño.</p>
+    </div>
+    <div class="studio-img" aria-hidden="true">
+      <div class="ventana"><div class="ventana-barra"><i></i><i></i><i></i><span>CUBI ART Studio</span></div><div class="ventana-lienzo" id="pixeles"></div></div>
+    </div>
+  </section>
+
+  <section id="preguntas" class="seccion">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      <details><summary>¿Cómo pago?</summary><p>No cobramos en la página. Después de tu pedido te escribimos para confirmar el precio y acordar contigo la forma de pago.</p></details>
+      <details><summary>¿El precio del catálogo es el final?</summary><p>Es el precio del modelo tal como se ve. Si pides cambios de color, de tamaño o varias piezas, lo confirmamos por mensaje.</p></details>
+      <details><summary>¿Puedo cambiar los colores de un modelo?</summary><p>Sí. Escríbelo en tu pedido y te decimos si tenemos esos colores de papel.</p></details>
+      <details><summary>¿Hacen envíos?</summary><p>Solo en Colima y Villa de Álvarez. El envío a domicilio tiene costo extra; también podemos entregarte en un <a href="#entregas">punto de entrega</a>.</p></details>
+      <details><summary>¿Hacen diseños personalizados?</summary><p>Sí. Diseña tu figura en <a data-studio>CUBI ART Studio</a> y mándanosla. La revisamos y te decimos si la podemos hacer.</p></details>
+      <details><summary>¿Qué datos necesitan para contactarme?</summary><p>Solo tu nombre y uno de estos: tu usuario de Instagram, tu número de WhatsApp o tu correo. Los usamos únicamente para atender tu pedido.</p></details>
+    </div>
+  </section>
+
+  <section id="contacto" class="seccion clara">
+    <div class="contacto">
+      <div>
+        <h2>Contacto</h2>
+        <p class="sub">Escríbenos por Instagram o por correo, o déjanos un mensaje y nosotros te buscamos.</p>
+        <a class="ig" data-ig><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg><span><small>Instagram</small><b data-ig-user></b></span></a>
+        <a class="ig" data-correo><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><small>Correo</small><b data-correo-txt></b></span></a>
+      </div>
+      <div class="tarjeta"><h3>Mándanos un mensaje</h3><div id="formContacto"></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6.5v11L12 22l9-4.5v-11z" fill="#e8506a"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#f58a9c"/><path d="M12 11v11l9-4.5v-11z" fill="#c93752"/></svg>CUBI ART</div>
+  <nav aria-label="Pie de página"><a href="#catalogo">Catálogo</a><a href="#como-pedir">Cómo pedir</a><a data-studio>CUBI ART Studio</a><a data-ig>Instagram</a><a data-correo>Correo</a></nav>
+  <p>© <span id="anio"></span> CUBI ART · Figuras de cubos de papel hechas a mano.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/inicio.js"></script>
+</body>
+</html>
